@@ -31,17 +31,42 @@
 
 /* Styling for the container */
 .container {
-  background-color:skyblue; /* Container background color */
-  margin: 0 auto; /* Center the container horizontally */
-  max-width: 800px; /* Set a maximum width for the container */
-  padding: 20px; /* Add padding for spacing inside the container */
+  background-color: #f5f5f5; /* Container background color */
+  margin: 0; /* Remove margin to take full width */
+  padding: 0; /* Remove padding */
+  width: 100%; /* Take full width */
+  height: 100vh; /* Take full height */
+  overflow: hidden; /* Prevent scrolling */
 }
 
 /* Styling for the header */
 header {
-  background-color: rgb(182, 182, 101); /* Header background color */
-  padding: 10px; /* Add padding for spacing inside the header */
-  text-align: center; /* Center-align the text */
+  background-color: #282c34; /* Header background color */
+  padding: 15px; /* Add padding for spacing inside the header */
+  display: flex; /* Use flexbox for layout */
+  justify-content: space-between; /* Space between title and controls */
+  align-items: center; /* Center-align items vertically */
+  color: white; /* Text color */
+}
+
+.header-controls {
+  display: flex; /* Use flexbox for controls */
+  gap: 10px; /* Space between controls */
+}
+
+.toggle-button {
+  padding: 8px 15px; /* Add padding */
+  background-color: #61dafb; /* Button background color */
+  color: #282c34; /* Button text color */
+  border: none; /* Remove border */
+  border-radius: 4px; /* Add border radius */
+  cursor: pointer; /* Change cursor to pointer */
+  font-size: 14px; /* Font size */
+  font-weight: bold; /* Font weight */
+}
+
+.toggle-button:hover {
+  background-color: #21a1f1; /* Hover background color */
 }
 
 /* Styling for the table */
